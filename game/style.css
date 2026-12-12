@@ -1,0 +1,28 @@
+/* Brinebell page shell: one centred 1280x720 canvas, deep-sea backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #07141f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+main { width: min(1280px, 100vw); }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#status {
+  margin: 8px 4px 0;
+  color: #8fb3ad;
+  font-size: 14px;
+  text-align: center;
+}
